@@ -1,8 +1,13 @@
 {
   "tcu": {
     "version": 2,
-    "timestamp": 1738692000,
+    "timestamp": 1797332400,
     "news": [
+      {
+        "timestamp": 1797332400,
+        "platforms": "all",
+        "details": "<size=120%><b>The Fine Tuning Update</b></size>\n\n<b>New</b>\n- Favorite trombones: tap a name plate to move it to the front\n- Preview DLC songs, theaters and trombones before you buy\n- New song select, with difficulty, lanes, theater and challenges in one place\n- Buy 1, 5 or 10 card sacks at once\n- Sort custom songs A to Z or by newest\n\n<b>Fixed</b>\n- Smoother play when streaming to Steam Frame\n- Delete Custom Songs button greying out after a delete\n\n"
+      },
       {
         "timestamp": 1738692000,
         "platforms": "all",
